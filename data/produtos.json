@@ -1,0 +1,9 @@
+[
+  {
+    "id": 2,
+    "nome": "Monitor",
+    "categoria": "Hardware",
+    "preco": 249.9,
+    "estoque": 10
+  }
+]
